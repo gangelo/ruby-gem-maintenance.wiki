@@ -1,0 +1,23 @@
+# Gem dependencies
+
+| Gem | Dependencies |
+|----------|----------|
+| [branch-name](https://github.com/gangelo/branch-name) | thor_nested_subcommand|
+| [deco_lite](https://github.com/gangelo/deco_lite)||
+| [dsu](https://github.com/gangelo/dsu) | thor_nested_subcommand |
+| [immutable_struct_ex](https://github.com/gangelo/immutable_struct_ex) | x |
+| [immutable_struct_ex_redactable](https://github.com/gangelo/immutable_struct_ex_redactable)||
+| [LittleWeasel](https://github.com/gangelo/LittleWeasel) ||
+| [mad_flatter](https://github.com/gangelo/mad_flatter) || 
+| [MonkeyEngine](https://github.com/gangelo/monkeyengine) ||
+| [ProtectedConstructor](https://github.com/gangelo/ProtectedConstructor) ||
+| [rcmdr](https://github.com/gangelo/rcmdr) ||
+| [simple_command_dispatcher](https://github.com/gangelo/simple_command_dispatcher) ||
+| [thor_nested_subcommand](https://github.com/gangelo/thor_nested_subcommand) ||
+
+# Maintenance order
+
+
+immutable_struct_ex
+mad_flatter
+deco_lite
