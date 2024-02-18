@@ -7,7 +7,7 @@
 | [dsu](https://github.com/gangelo/dsu) | [thor_nested_subcommand](https://github.com/gangelo/thor_nested_subcommand) |
 | [immutable_struct_ex](https://github.com/gangelo/immutable_struct_ex) | N/A |
 | [immutable_struct_ex_redactable](https://github.com/gangelo/immutable_struct_ex_redactable)| [immutable_struct_ex](https://github.com/gangelo/immutable_struct_ex) |
-| [LittleWeasel](https://github.com/gangelo/LittleWeasel) ||
+| [LittleWeasel](https://github.com/gangelo/LittleWeasel) | N/A |
 | [mad_flatter](https://github.com/gangelo/mad_flatter) || 
 | [MonkeyEngine](https://github.com/gangelo/monkeyengine) ||
 | [ProtectedConstructor](https://github.com/gangelo/ProtectedConstructor) ||
