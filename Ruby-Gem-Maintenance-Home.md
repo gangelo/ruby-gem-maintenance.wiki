@@ -9,7 +9,7 @@
 | [immutable_struct_ex_redactable](https://github.com/gangelo/immutable_struct_ex_redactable)| [immutable_struct_ex](https://github.com/gangelo/immutable_struct_ex) |
 | [LittleWeasel](https://github.com/gangelo/LittleWeasel) | N/A |
 | [mad_flatter](https://github.com/gangelo/mad_flatter) | N/A | 
-| [MonkeyEngine](https://github.com/gangelo/monkeyengine) ||
+| [MonkeyEngine](https://github.com/gangelo/monkeyengine) | [LittleWeasel](https://github.com/gangelo/LittleWeasel), [ProtectedConstructor](https://github.com/gangelo/ProtectedConstructor) |
 | [ProtectedConstructor](https://github.com/gangelo/ProtectedConstructor) ||
 | [rcmdr](https://github.com/gangelo/rcmdr) ||
 | [simple_command_dispatcher](https://github.com/gangelo/simple_command_dispatcher) ||
