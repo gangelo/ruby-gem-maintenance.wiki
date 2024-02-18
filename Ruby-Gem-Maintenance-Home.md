@@ -5,8 +5,8 @@
 | [branch-name](https://github.com/gangelo/branch-name) | [thor_nested_subcommand](https://github.com/gangelo/thor_nested_subcommand) |
 | [deco_lite](https://github.com/gangelo/deco_lite)| [immutable_struct_ex](https://github.com/gangelo/immutable_struct_ex), [mad_flatter](https://github.com/gangelo/mad_flatter) |
 | [dsu](https://github.com/gangelo/dsu) | [thor_nested_subcommand](https://github.com/gangelo/thor_nested_subcommand) |
-| [immutable_struct_ex](https://github.com/gangelo/immutable_struct_ex) | x |
-| [immutable_struct_ex_redactable](https://github.com/gangelo/immutable_struct_ex_redactable)||
+| [immutable_struct_ex](https://github.com/gangelo/immutable_struct_ex) | N/A |
+| [immutable_struct_ex_redactable](https://github.com/gangelo/immutable_struct_ex_redactable)| [immutable_struct_ex](https://github.com/gangelo/immutable_struct_ex) |
 | [LittleWeasel](https://github.com/gangelo/LittleWeasel) ||
 | [mad_flatter](https://github.com/gangelo/mad_flatter) || 
 | [MonkeyEngine](https://github.com/gangelo/monkeyengine) ||
